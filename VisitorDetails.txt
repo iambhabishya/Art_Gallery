@@ -1,0 +1,7 @@
+ID|Name|Gender|Contact|RegistrationDate|TicketType|TicketCost|VisitCount|RewardPoints|CancelCount|IsActive|IsBought|BuyCount|ArtworkName|ArtworkPrice|
+DiscountAmount|FinalPrice|RefundableAmount|CancellationReason
+2211|Future Koirala|Male|987654321|1-Jan-2023|Standard|1000.00|1|0.00|1|true|false|0||0.00|200.00|1800.00|1800.00|Colour was faded.
+1122|Bhabishya Koirala|Male|987654321|1-Jan-2023|Elite|2000.00|0|0.00|0|false|false|0||0.00|0.00|0.00|0.00|
+11|Ram Koirala|Male|9876543211|1-Jan-2023|Elite|2000.00|1|12000000.00|0|true|true|1|Rockstar poster|1000000.00|400000.00|600000.00|0.00|
+22|Sita Kumari|Female|987654321|1-Jan-2023|Standard|1000.00|10|4499999.99|0|true|true|2|Pasupati Poster|100000.00|15000.00|85000.00|0.00|
+55|Ram Kumar|Male|9876554321|1-Jan-2023|Standard|1000.00|1|0.00|0|true|false|0||0.00|0.00|0.00|0.00|
